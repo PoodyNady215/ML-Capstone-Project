@@ -2,9 +2,12 @@
 
 An end-to-end, **leakage-free** Machine Learning Capstone Project on the **UCI Heart Disease Dataset** (`heart_disease_uci.csv`), covering Exploratory Data Analysis (EDA), Cohort Bias Auditing, Preprocessing, Supervised Learning (Regression & Classification), and Unsupervised Learning (K-Means Clustering & PCA).
 
-- **Dataset:** [UCI Heart Disease Dataset (Kaggle)](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data)
-- **Executable Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1fy1TWWPVuIEoKdbJXHCsIcalDUwuXcL6?usp=sharing)
-- **Repository:** [PoodyNady215/ML-Capstone-Project](https://github.com/PoodyNady215/ML-Capstone-Project)
+## Quick Links
+* **Final Report (PDF):** [View project_report.pdf](./project_report.pdf)
+* **Google Colab Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1fy1TWWPVuIEoKdbJXHCsIcalDUwuXcL6?usp=sharing)
+* **Notebook File:** [ML_Capstone_Heart_Disease.ipynb](./notebooks/ML_Capstone_Heart_Disease.ipynb)
+* **Dataset:** [UCI Heart Disease Dataset (Kaggle)](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data)
+* **Repository:** [PoodyNady215/ML-Capstone-Project](https://github.com/PoodyNady215/ML-Capstone-Project)
 
 ---
 
